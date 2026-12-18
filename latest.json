@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.2.0",
-  "build": 2,
-  "min_supported_build": 2,
-  "released_at": "2026-12-18T13:34:00Z",
+  "version": "0.2.1",
+  "build": 3,
+  "min_supported_build": 3,
+  "released_at": "2026-12-18T13:51:00Z",
   "notes": {
-    "en": "AI chat with a confirmation sheet, and task sync. Projects, goals, notes and ideas still do not sync.",
-    "ar": "أول إصدار مع محادثة الذكاء الاصطناعي ومزامنة المهام."
+    "en": "Signed with MADAR's fixed release key: updates now install over the previous build. If you are on 0.1.0, uninstall it once before installing this.",
+    "ar": "موقّع بالمفتاح الثابت لمدار: التحديثات تُثبَّت فوق الإصدار السابق. إن كنت على 0.1.0 فاحذف التطبيق مرة واحدة قبل تثبيت هذا الإصدار."
   },
   "android": {
-    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.0/MADAR-0.2.0-android.apk",
-    "sha256": "999ae3e0e48191d667bd5458cca975c671bb6de382b7831f39aebc3cc1076dc3",
+    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.1/MADAR-0.2.1-android.apk",
+    "sha256": "ee73f43f5d9ddf16ea1842dae29031424c96f422585aa774521881ceb1f01270",
     "size_bytes": 19803391
   }
 }
