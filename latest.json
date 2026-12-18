@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.1.0",
-  "build": 1,
-  "min_supported_build": 1,
-  "released_at": "2026-12-18T07:50:00Z",
+  "version": "0.2.0",
+  "build": 2,
+  "min_supported_build": 2,
+  "released_at": "2026-12-18T13:34:00Z",
   "notes": {
-    "en": "First Android build. Real account, tasks, goals, notes, ideas, projects, fingerprint lock, Arabic and English. AI chat and backend sync are not in yet.",
-    "ar": "أول إصدار لأندرويد. حساب حقيقي، مهام، أهداف، ملاحظات، أفكار، مشاريع، قفل بالبصمة، عربي وإنجليزي. المحادثة مع الذكاء الاصطناعي والمزامنة لم يصلا بعد."
+    "en": "AI chat with a confirmation sheet, and task sync. Projects, goals, notes and ideas still do not sync.",
+    "ar": "أول إصدار مع محادثة الذكاء الاصطناعي ومزامنة المهام."
   },
   "android": {
-    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.1.0/MADAR-0.1.0-android.apk",
-    "sha256": "ecfa3ecda0309a6368a5d31930cb3b459272d590c8bdf34f865d641ada5ef9c6",
-    "size_bytes": 19607531
+    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.0/MADAR-0.2.0-android.apk",
+    "sha256": "999ae3e0e48191d667bd5458cca975c671bb6de382b7831f39aebc3cc1076dc3",
+    "size_bytes": 19803391
   }
 }
