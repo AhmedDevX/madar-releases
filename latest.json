@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.2.3",
-  "build": 5,
+  "version": "0.2.4",
+  "build": 6,
   "min_supported_build": 3,
-  "released_at": "2026-12-19T05:03:18Z",
+  "released_at": "2026-12-19T17:12:00Z",
   "notes": {
-    "en": "The icon you picked is the app icon now, and every screen has its own MADAR icon instead of Flutter's defaults. Projects, goals, notes and ideas sync, and deletes travel between devices.",
-    "ar": "الأيقونة التي اخترتها أصبحت أيقونة التطبيق، وكل شاشة لها أيقونتها المرسومة لمدار بدل أيقونات فلاتر الافتراضية. المشاريع والأهداف والملاحظات والأفكار تتزامن، والحذف ينتقل بين الأجهزة."
+    "en": "A record button in the MADAR AI chat: speak instead of typing, and the words land in the conversation as if you wrote them. Voice consent is saved on your account, and you can turn it off in Settings at any time.",
+    "ar": "زرار تسجيل صوتي في شات مدار AI: سجّل بدل ما تكتب، والكلام يتحوّل نص ويدخل المحادثة زي الرسالة المكتوبة. الموافقة على الصوت محفوظة في حسابك، وتقدر تقفلها من الإعدادات في أي وقت."
   },
   "android": {
-    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.3/MADAR-0.2.3-android.apk",
-    "sha256": "0212caccaab8d7205dd289365068ac894e316bddae348b6170d4bcfd8f2b34e4",
-    "size_bytes": 20275552
+    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.4/MADAR-0.2.4-android.apk",
+    "sha256": "d1bfb03e787f36f9101e75aa58228b9a5cb7591d8affc876caca6b8ed807f6e5",
+    "size_bytes": 20308752
   }
 }
