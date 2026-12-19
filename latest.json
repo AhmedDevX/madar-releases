@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.2.2",
-  "build": 4,
+  "version": "0.2.3",
+  "build": 5,
   "min_supported_build": 3,
-  "released_at": "2026-12-18T15:35:00Z",
+  "released_at": "2026-12-19T05:03:18Z",
   "notes": {
-    "en": "AI data sharing now has a control in Settings and in the chat, and the message you are typing is no longer lost when you change tabs or close the app.",
-    "ar": "مشاركة البيانات مع الذكاء الاصطناعي أصبح لها مفتاح في الإعدادات وداخل المحادثة، والرسالة التي تكتبها لم تعد تُفقد عند تغيير التبويب أو إغلاق التطبيق."
+    "en": "The icon you picked is the app icon now, and every screen has its own MADAR icon instead of Flutter's defaults. Projects, goals, notes and ideas sync, and deletes travel between devices.",
+    "ar": "الأيقونة التي اخترتها أصبحت أيقونة التطبيق، وكل شاشة لها أيقونتها المرسومة لمدار بدل أيقونات فلاتر الافتراضية. المشاريع والأهداف والملاحظات والأفكار تتزامن، والحذف ينتقل بين الأجهزة."
   },
   "android": {
-    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.2/MADAR-0.2.2-android.apk",
-    "sha256": "66f20f68b3efee4961980afe354d018843aa5e19f8d29b4d00db1f635d52ff98",
-    "size_bytes": 19803391
+    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.3/MADAR-0.2.3-android.apk",
+    "sha256": "0212caccaab8d7205dd289365068ac894e316bddae348b6170d4bcfd8f2b34e4",
+    "size_bytes": 20275552
   }
 }
