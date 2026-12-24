@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "0.2.6",
-  "build": 8,
+  "version": "0.2.7",
+  "build": 9,
   "min_supported_build": 3,
-  "released_at": "2026-12-21T06:46:34Z",
+  "released_at": "2026-12-24T19:30:07Z",
   "notes": {
-    "en": "Each account's data is now isolated on the phone: a second account signing in on the same device hides the first account's rows until it signs back in, and nothing is deleted from the server. The fingerprint lock also stays closed when a prompt fails (too many wrong attempts, or no sensor) instead of opening the app.",
-    "ar": "بيانات كل حساب بقت معزولة على الموبايل. لو حد سجّل حساب تاني على نفس الجهاز، بيانات الحساب الأول مش هتظهر له — وهترجع زي ما هي لما صاحبها يسجّل دخول تاني، ومفيش حاجة بتتمسح من السيرفر. كمان قفل البصمة بقى يقفل التطبيق لو البصمة فشلت كتير أو الحساس مش متاح، بدل ما يفتح."
+    "en": "AI answers now appear as they are written instead of arriving all at once. Syncing asks the server for less: five tables at once instead of one after another, only the columns the app uses, and one read of your settings instead of six. Lists show a loading shape instead of \"empty\" while they load. Nothing you already use works differently.",
+    "ar": "ردود الذكاء الاصطناعي بقت تظهر وهي بتتكتب بدل ما تنزل مرة واحدة. المزامنة بقت تطلب من السيرفر أقل: خمس جداول مرة واحدة بدل واحدة ورا التانية، والأعمدة اللي التطبيق بيستخدمها بس، وقريّة واحدة لإعداداتك بدل ستة. القوائم بتوريك شكل تحميل بدل «فاضي» وهي بتحمّل. مفيش حاجة بتستخدمها اتغيرت."
   },
   "android": {
-    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.6/MADAR-0.2.6-android.apk",
-    "sha256": "e05b04d9aa7c3ed3b93a0828eb12e0a0e15944d60b734dd7cb14cd02110a605b",
-    "size_bytes": 20374476
+    "url": "https://github.com/AhmedDevX/madar-releases/releases/download/v0.2.7/MADAR-0.2.7-android.apk",
+    "sha256": "fc2fa94a417aba978d24dbef65f80cd599800afe4ae1c05ea8c092d1e5958212",
+    "size_bytes": 20374464
   }
 }
